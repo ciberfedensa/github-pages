@@ -1127,3 +1127,8 @@ app.deapseek.com
 deep-seek.bar
 deep-seek.rest
 v3-grok.com
+ask-chat.ai
+chatlee.ai
+simpl.ai
+hatbot.app
+www.chatday.ai
