@@ -1136,6 +1136,7 @@ c05.45-39-198-18.sslip.io
 td-pool-01.f1push-eino.workers.dev
 kaquanhao.oss-cn-hongkong.aliyuncs.com
 gupdateonline.com
+parsleymedia.com
 xmr-eu1.nanopool.org
 lastpass.co.com
 6471251.brevosend.com
